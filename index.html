@@ -1,0 +1,315 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheahuch | Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!-- Bootstrap JS -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
+
+    <style>
+    body {
+        scroll-behavior: smooth;
+    }
+    section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+    /* HERO */
+    .hero {
+        height: 100vh;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        
+        background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #6a11cb); 
+        background-size: 400% 400%; 
+        animation: gradientBG 8s ease infinite;
+    }
+
+    @keyframes gradientBG {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .section-padding {
+        padding: 80px 0;
+    }
+    /* PROJECTS */
+    .project-card {
+        border: none;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: 0.3s ease;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .project-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .project-card img {
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .profile-wrap {
+    width: 400px;
+    height: 400px;
+    margin: auto;
+    border-radius: 50%;
+    padding: 6px;
+    background: linear-gradient(135deg, #0d6efd, #6a11cb, #00c6ff);
+    box-shadow: 0 25px 60px rgba(13,110,253,0.35);
+    transition: 0.4s ease;
+}
+
+
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #fff;
+}
+
+    /* SKILLS */
+    .skill-box {
+        background: #fff;
+        padding: 30px 20px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        transition: 0.3s ease;
+    }
+
+    .skill-box i {
+        font-size: 55px;
+        margin-bottom: 15px;
+        color: #333;
+    }
+
+    .skill-box:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .skill-box:hover i {
+        color: #0d6efd;
+    }
+    </style>
+    </head>
+
+    <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">Kong Cheahuch</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+
+                <li class="nav-item"><a class="nav-link" href="#project">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skill">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Hello, I'm Cheahuch</h1>
+        <p class="lead">Web Developer | Photographer | Programmer</p>
+
+        <a href="#about" class="btn btn-primary btn-lg mt-3">
+            About Me
+        </a>
+    </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section-padding bg-light">
+    <div class="container">
+    <div class="row align-items-center gy-4">
+
+        <div class="col-md-6">
+            <h2 class="fw-bold mb-3">About Me</h2>
+            <p class="text-muted fs-5">
+                I am a passionate <strong>Web Developer</strong> with experience in
+                <strong>HTML, CSS, JavaScript,</strong>.
+                I enjoy building modern, responsive, and user-friendly websites.
+            </p>
+
+            <div class="d-flex gap-2 mt-3 flex-wrap">
+                <span class="badge bg-primary">HTML</span>
+                <span class="badge bg-secondary">CSS</span>
+                <span class="badge bg-warning text-dark">JavaScript</span>
+                <span class="badge bg-info text-dark">Bootstrap</span>
+                <!-- <span class="badge bg-danger">Laravel</span> -->
+            </div>
+        </div>
+
+<div class="profile-wrap">
+    <img src="./image/Untitled-1_1.jpg"
+         class="profile-img"
+         alt="Profile">
+</div>
+
+
+    </div>
+    </div>
+    </section>
+<!-- EDUCATION -->
+<section id="education" class="section-padding">
+<div class="container">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Education</h2>
+    </div>
+
+    <div class="row justify-content-center gy-4">
+
+        <!-- University -->
+        
+        <!-- High School -->
+        <div class="col-md-8">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-body p-4">
+                    <h4 class="fw-bold mb-2">
+                        Purthom High School
+                    </h4>
+                    <p class="text-muted mb-1">
+                        High School Diploma
+                    </p>
+                    <p class="mb-0">
+                        Completed general education with strong interest in technology and computer studies.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-8">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-body p-4">
+                    <h4 class="fw-bold mb-2">
+                        Royal University of Phnom Penh (RUPP)
+                    </h4>
+                    <p class="text-muted mb-1">
+                        Bachelor Degree (Studying)
+                    </p>
+                    <p class="mb-0">
+                        Major in <strong>Information Technology / Computer Science</strong><br>
+                        Currently focusing on web development, programming, and modern technologies.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+
+    <!-- PROJECTS -->
+    <section id="project" class="section-padding bg-light">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">My Projects</h2>
+            <p class="text-muted">Some of my recent works</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Project 1 -->
+            <div class="col-md-4">
+                <div class="card project-card">
+                    <img src="./image/Screenshot 2025-12-19 083730.png" class="card-img-top" alt="Project 1">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">KLA Website</h5>
+                        <p class="card-text text-muted">
+                            Responsive website built using HTML, CSS, Bootstrap.
+                        </p>
+                        <div class="d-flex gap-2">
+                            <a href="https://kla-eta.vercel.app/" target="_blank"
+                            class="btn btn-primary btn-sm">
+                            Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skill" class="section-padding">
+    <div class="container">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Skills</h2>
+    </div>
+
+
+
+    <div class="row g-4 text-center">
+
+    <div class="col-md-3 col-6"><div class="skill-box"><i class="fa-brands fa-html5"></i><p>HTML</p></div></div>
+    <div class="col-md-3 col-6"><div class="skill-box"><i class="fa-brands fa-css3-alt"></i><p>CSS</p></div></div>
+    <div class="col-md-3 col-6"><div class="skill-box"><i class="fa-brands fa-js"></i><p>JavaScript</p></div></div>
+    <div class="col-md-3 col-6"><div class="skill-box"><i class="fa-brands fa-bootstrap"></i><p>Bootstrap</p></div></div>
+    <div class="col-md-3 col-6"><div class="skill-box"><i class="fa-brands fa-react"></i><p>ReactJS</p></div></div>
+    <div class="col-md-3 col-6"><div class="skill-box"><i class="fa-brands fa-php"></i><p>PHP</p></div></div>
+    <div class="col-md-3 col-6"><div class="skill-box"><i class="fa-brands fa-laravel"></i><p>Kid Laravel</p></div></div>
+    <div class="col-md-3 col-6"><div class="skill-box"><i class="fa-solid fa-camera"></i><p>Photographer</p></div></div>
+
+    </div>
+    </div>
+    </section>
+
+    <!-- CONTACT -->
+    <main id="contact" class="section-padding bg-light">
+    <div class="container text-center">
+    <h2 class="fw-bold mb-4">Contact Me</h2>
+
+    <div class="d-flex justify-content-center gap-3">
+    <a href="https://web.facebook.com/huch.kaizen" target="_blank"
+    class="btn btn-outline-primary rounded-circle d-flex align-items-center justify-content-center"
+    style="width:55px;height:55px;"><i class="fa-brands fa-facebook-f fs-4"></i></a>
+
+    <a href="https://github.com/huchhhhh" target="_blank"
+    class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center"
+    style="width:55px;height:55px;"><i class="fa-brands fa-github fs-4"></i></a>
+
+    <a href="https://www.instagram.com/ajinomoto_hayy/" target="_blank"
+    class="btn btn-outline-danger rounded-circle d-flex align-items-center justify-content-center"
+    style="width:55px;height:55px;"><i class="fa-brands fa-instagram fs-4"></i></a>
+    </div>
+    </div>
+    </main >
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2025 Cheahuch | All Rights Reserved</p>
+    </footer>
+
+    </body>
+    </html>
